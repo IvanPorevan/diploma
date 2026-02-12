@@ -1,0 +1,213 @@
+/* style/variables.css */
+
+/* ========== Design Tokens ========== */
+:root{
+  /* layout */
+  --artboard-w: 1920px;
+  --page-pad: 120px;
+  --page-pad-md: 56px;
+  --page-pad-sm: 22px;
+
+  --header-h: 96px;
+
+
+  /* colors */
+  --bg-primary: #0A0A12;
+  --bg-secondary: #1A1A28;
+
+  --text-primary: #C0C0D0;
+  --text-secondary: #FFFFFF;
+
+  --accent-pink: #FF007F;
+  --accent-blue: #00F0FF;
+  --accent-green: #B0FF00;
+  --accent-red: #FF3333;
+
+  --gradient-accent: linear-gradient(157deg, #FF007F 18.01%, #00F0FF 111.83%);
+
+  /* effects */
+  --shadow-lg: 0 24px 90px rgba(0,0,0,.55);
+
+  /* typography */
+  --font-head: "Unbounded", sans-serif;
+  --font-body: "Play", sans-serif;
+
+  /* type scale */
+  --h1: 36px;
+  --h2: 28px;
+  --h3: 22px;
+
+  --body-bold: 18px;
+  --main: 16px;
+  --additional: 14px;
+  --button: 14px;
+
+  /* letter spacing */
+  --ls-h1: -0.05em; /* -5% */
+  --ls-0: 0em;
+}
+
+/* ========== Base / Reset ========== */
+*{ box-sizing: border-box; }
+html, body{
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body{
+  overflow-x: hidden;
+}
+
+body{
+  font-family: var(--font-body);
+  font-size: var(--main);
+  font-weight: 400;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+}
+
+img{ max-width: 100%; display: block; }
+
+/* ========== Headings ========== */
+h1, h2, h3{
+  margin: 0;
+  font-family: var(--font-head);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+h1{
+  font-size: var(--h1);
+  font-weight: 700;
+  letter-spacing: var(--ls-h1);
+}
+
+h2{
+  font-size: var(--h2);
+  font-weight: 700;
+  letter-spacing: var(--ls-0);
+}
+
+h3{
+  font-size: var(--h3);
+  font-weight: 600; /* SemiBold */
+  letter-spacing: var(--ls-0);
+}
+
+/* ========== Text styles (utility) ========== */
+.text-body-bold{
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--body-bold);
+  color: var(--text-secondary);
+}
+
+.text-main{
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--main);
+  color: var(--text-primary);
+}
+
+.text-additional{
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--additional);
+  color: var(--text-primary);
+}
+
+.text-button{
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--button);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+/* hidden svg defs holder */
+.svg-defs{
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+
+
+/* ===== Scrollbar ===== */
+html{
+  scrollbar-color: rgba(0,240,255,.35) rgba(26,26,40,.6);
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar{
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track{
+  background: rgba(26,26,40,.6);
+}
+
+::-webkit-scrollbar-thumb{
+  background: rgba(0,240,255,.28);
+  border-radius: 10px;
+  border: 2px solid rgba(26,26,40,.6);
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: rgba(0,240,255,.45);
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer{
+  padding: 34px 0 36px;
+  background: var(--bg-primary);
+  border-top: 1px solid rgba(255,255,255,.06);
+}
+
+.footer .page{
+  display: grid;
+  grid-template-columns: 220px 1fr 180px;
+  gap: 30px;
+  align-items: center;
+}
+
+.footer__logo{
+  width: 86px;
+  height: auto;
+  filter: drop-shadow(0 0 18px rgba(0,240,255,.10));
+}
+
+.footer__copy{
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: rgba(255,255,255,.62);
+}
+
+.footer__links{
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.footer__links a{
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: rgba(255,255,255,.62);
+  text-decoration: none;
+}
+
+.footer__links a:hover{
+  color: var(--accent-blue);
+}
+
+.footer__social{
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

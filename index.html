@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delta Game</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+
+<body class="snap-page">
+
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="about-frame" viewBox="0 0 601 135">
+        <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M600.91 19.3102H601V120.849C601 123.611 598.761 125.849 596 125.849H185.19L173.109 132.863C172.205 134.155 170.705 135 169.009 135H4.99989C2.23846 135 -0.00012207 132.761 -0.00012207 130V64.7569C-0.00012207 64.7451 -8.13358e-05 64.7333 0 64.7215V24.3102C0 21.5488 2.23858 19.3102 5 19.3102H398.22L427.802 2.13676C428.706 0.844853 430.205 0 431.902 0H595.91C598.672 0 600.91 2.23858 600.91 5V19.3102Z"
+          fill="none"
+          stroke="url(#about-frame-grad)"
+          stroke-width="2"
+          stroke-linejoin="round"
+        />
+      </symbol>
+
+      <linearGradient id="about-frame-grad" x1="-56.2814" y1="-0.169827" x2="-32.7582" y2="251.162" gradientUnits="userSpaceOnUse">
+        <stop offset="0.157305" stop-color="#FF007F"/>
+        <stop offset="0.86503" stop-color="#00F0FF"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- HEADER (меню) -->
+  <header class="header" aria-label="Шапка сайта">
+    <div class="topbar">
+      <a class="brand" href="./index.html" aria-label="Delta Game — главная">
+        <img class="brand__logo" src="img/logo.svg" alt="Delta Game" />
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="nav nav--desktop" aria-label="Основная навигация">
+        <a class="nav__link is-active" href="#hero" data-link="hero">ГЛАВНАЯ</a>
+        <a class="nav__link" href="#about" data-link="about">О КЛУБЕ</a>
+        <a class="nav__link" href="#rooms" data-link="rooms">ЗАЛЫ</a>
+        <a class="nav__link" href="#prices" data-link="prices">ТАРИФЫ</a>
+        <a class="nav__link" href="./booking.html">БРОНИРОВАНИЕ</a>
+        <a class="nav__link" href="#contacts" data-link="contacts">КОНТАКТЫ</a>
+      </nav>
+
+      <div class="topbar__right">
+        <a class="corner-btn corner-btn--sm topbar__cta" href="bron.html"><span></span>Забронировать</a>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span class="burger__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile panel -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="nav nav--mobile" aria-label="Мобильная навигация">
+        <a class="nav__link is-active" href="#hero" data-link="hero">ГЛАВНАЯ</a>
+        <a class="nav__link" href="#about" data-link="about">О КЛУБЕ</a>
+        <a class="nav__link" href="#rooms" data-link="rooms">ЗАЛЫ</a>
+        <a class="nav__link" href="#prices" data-link="prices">ТАРИФЫ</a>
+        <a class="nav__link" href="./booking.html">БРОНИРОВАНИЕ</a>
+        <a class="nav__link" href="#contacts" data-link="contacts">КОНТАКТЫ</a>
+        <a class="corner-btn corner-btn--sm" href="bron.html"><span></span>Забронировать</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN (все секции — “экраны”) -->
+  <main class="snap-root" aria-label="Основной контент">
+
+    <!-- HERO -->
+    <section class="section hero snap" id="hero" aria-label="Главный экран">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="page hero__page">
+        <div class="hero__content">
+          <div class="hero__left">
+            <img class="hero__title-img" src="img/CLUBNAME.svg" alt="Delta Game" />
+
+            <p class="hero__subtitle">
+              <span>Твое</span>
+              <span>пространство</span>
+              <span>для игр</span>
+            </p>
+
+            <div class="hero__actions">
+              <a class="corner-btn" href="bron.html"><span></span>Забронировать</a>
+              <a class="corner-btn corner-btn--outline" href="./booking.html"><span></span>Узнать больше</a>
+            </div>
+          </div>
+
+          <div class="hero__right" aria-hidden="true">
+            <img class="hero__girl" src="img/elem_main.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about snap" id="about" aria-label="О нас">
+      <div class="about__bg" aria-hidden="true"></div>
+
+      <div class="page">
+        <header class="about__header">
+          <p class="kicker">О НАС</p>
+
+          <h2 class="about__title">
+            DELTA GAME ПОГРУЖЕНИЕ <span>В ИГРОВОЙ РАЙ</span>
+          </h2>
+
+          <p class="about__lead">
+            Здесь каждая деталь создана для тех, кто живёт игрой!
+          </p>
+        </header>
+
+        <div class="about__cards" role="list">
+          <article class="info-card info-card--left-top" role="listitem">
+            <svg class="info-card__frame" viewBox="0 0 601 135" preserveAspectRatio="none" aria-hidden="true">
+              <use href="#about-frame"></use>
+            </svg>
+            <p class="info-card__text">
+              Безопасность личных вещей — индивидуальные ячейки для хранения гарантируют порядок и спокойствие.
+            </p>
+          </article>
+
+          <article class="info-card info-card--center" role="listitem">
+            <svg class="info-card__frame" viewBox="0 0 601 135" preserveAspectRatio="none" aria-hidden="true">
+              <use href="#about-frame"></use>
+            </svg>
+            <p class="info-card__text">
+              VIP-комнаты — уютные пространства для 1–5 геймеров.
+            </p>
+          </article>
+
+          <article class="info-card info-card--right-top" role="listitem">
+            <svg class="info-card__frame" viewBox="0 0 601 135" preserveAspectRatio="none" aria-hidden="true">
+              <use href="#about-frame"></use>
+            </svg>
+            <p class="info-card__text">
+              Беспроводное оборудование и зарядки встроены прямо в игровые столы.
+            </p>
+          </article>
+
+          <article class="info-card info-card--left-bottom" role="listitem">
+            <svg class="info-card__frame" viewBox="0 0 601 135" preserveAspectRatio="none" aria-hidden="true">
+              <use href="#about-frame"></use>
+            </svg>
+            <p class="info-card__text">
+              Мощная вентиляция помогает сохранять фокус даже в напряжённых матчах.
+            </p>
+          </article>
+
+          <article class="info-card info-card--right-bottom" role="listitem">
+            <svg class="info-card__frame" viewBox="0 0 601 135" preserveAspectRatio="none" aria-hidden="true">
+              <use href="#about-frame"></use>
+            </svg>
+            <p class="info-card__text">
+              Быстрый интернет — забудьте о лагах, соединение стабильно.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOMS -->
+    <section class="section rooms snap" id="rooms" aria-label="Залы">
+      <div class="rooms__side-lines" aria-hidden="true"></div>
+
+      <div class="page rooms__page">
+        <header class="rooms__header">
+          <p class="kicker">ЗАЛЫ</p>
+
+          <h2 class="rooms__title">
+            ПОГРУЗИТЕСЬ <span>В ГЕЙМИНГ БЕЗ ГРАНИЦ!</span>
+          </h2>
+
+          <p class="rooms__lead">
+            Просторные локации с топовым железом и всем необходимым для длинных побед.
+            Заказывайте закуски и напитки без отрыва от процесса.
+          </p>
+        </header>
+
+      <div class="rooms__canvas" role="list" aria-label="Залы клуба">
+
+        <!-- АРТБОРД -->
+        <div class="rooms__artboard">
+
+          <!-- Фон-схема -->
+          <img class="rooms__scheme" src="./img/bg_vip.svg" alt="" aria-hidden="true" />
+
+          <!-- Контент поверх схемы -->
+          <div class="rooms__content">
+
+            <figure class="room room--five" role="listitem">
+              <div class="room__media">
+                <img src="./img/vip5.png" alt="VIP на пятерых" loading="lazy" />
+              </div>
+              <figcaption class="room__cap">ВИП НА ПЯТЕРЫХ</figcaption>
+            </figure>
+
+            <figure class="room room--one" role="listitem">
+              <div class="room__media">
+                <img src="./img/vip1.png" alt="VIP на одного" loading="lazy" />
+              </div>
+              <figcaption class="room__cap">ВИП НА ОДНОГО</figcaption>
+            </figure>
+
+            <figure class="room room--two" role="listitem">
+              <div class="room__media">
+                <img src="./img/vip2.png" alt="VIP на двоих" loading="lazy" />
+              </div>
+              <figcaption class="room__cap">ВИП НА ДВОИХ</figcaption>
+            </figure>
+
+            <figure class="room room--three" role="listitem">
+              <div class="room__media">
+                <img src="./img/vip3.png" alt="VIP на троих" loading="lazy" />
+              </div>
+              <figcaption class="room__cap">ВИП НА ТРОИХ</figcaption>
+            </figure>
+
+          </div>
+        </div>
+      </div>
+
+
+
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section class="section prices snap" id="prices" aria-label="Тарифы">
+      <div class="page">
+        <p class="kicker">ПРАЙС</p>
+        <h2 class="prices__title">ВЫБЕРИ СВОЙ <span>ЛУЧШИЙ ТАРИФ</span></h2>
+
+        <!-- SVG filter defs: один раз -->
+        <svg class="prices__svg" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="turbulent-displace" colorInterpolationFilters="sRGB" x="-20%" y="-20%" width="140%" height="140%">
+              <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1" seed="1" />
+              <feOffset in="noise1" dx="0" dy="0" result="offsetNoise1">
+                <animate attributeName="dy" values="700; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+              </feOffset>
+
+              <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2" seed="1" />
+              <feOffset in="noise2" dx="0" dy="0" result="offsetNoise2">
+                <animate attributeName="dy" values="0; -700" dur="6s" repeatCount="indefinite" calcMode="linear" />
+              </feOffset>
+
+              <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise1b" seed="2" />
+              <feOffset in="noise1b" dx="0" dy="0" result="offsetNoise3">
+                <animate attributeName="dx" values="490; 0" dur="6s" repeatCount="indefinite" calcMode="linear" />
+              </feOffset>
+
+              <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="10" result="noise2b" seed="2" />
+              <feOffset in="noise2b" dx="0" dy="0" result="offsetNoise4">
+                <animate attributeName="dx" values="0; -490" dur="6s" repeatCount="indefinite" calcMode="linear" />
+              </feOffset>
+
+              <feComposite in="offsetNoise1" in2="offsetNoise2" result="part1" />
+              <feComposite in="offsetNoise3" in2="offsetNoise4" result="part2" />
+              <feBlend in="part1" in2="part2" mode="color-dodge" result="combinedNoise" />
+
+              <feDisplacementMap in="SourceGraphic" in2="combinedNoise" scale="30" xChannelSelector="R" yChannelSelector="B" />
+            </filter>
+          </defs>
+        </svg>
+
+        <!-- Карточки грузим из JS (позже будет fetch из БД) -->
+        <div class="prices__grid" id="pricesGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- CONTACTS / LOCATION -->
+    <section class="section location snap" id="contacts" aria-label="Контакты и местоположение">
+      <div class="page location__page">
+
+        <header class="location__header">
+          <p class="kicker">МЕСТОПОЛОЖЕНИЕ</p>
+          <h2 class="location__title">КАК НАС НАЙТИ?</h2>
+        </header>
+
+        <div class="location__board">
+          <div class="location__map" aria-label="Карта Delta Game">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?ll=37.578568%2C55.755991&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg1NjM4MTA0MhJF0KDQvtCz0L7RgNC40L3QsNC70YzQvdCw0Y8g0JTQvtC90LXQvtC60YHQvtC60L7QtNCw0YjQvdC40Lkg0K3QtdGA0YHQvtC50LrQsCwgMS4yCgN_a01CFe3L1kI%2C&z=17.0"
+              width="100%"
+              height="100%"
+              frameborder="0"
+              allowfullscreen="true"
+              style="border:0;"
+              loading="lazy"
+              title="Delta Game на Яндекс.Карте">
+            </iframe>
+          </div>
+
+          <div class="loc-card loc-card--addr" aria-label="Адрес">
+            <p class="loc-card__text">
+              Проезд: Деловая набережная<br>
+              Республика, 12с2, Москва, 121099<br><br>
+              Круглосуточно<br>
+              +7 490-0000
+            </p>
+          </div>
+
+          <img class="location__route" src="img/line_map.svg" alt="" aria-hidden="true" />
+
+          <div class="loc-card loc-card--form" aria-label="Форма заявки">
+            <h3 class="loc-card__title">Забронировать место</h3>
+
+            <form class="loc-form" action="#" method="post">
+              <div class="loc-form__grid">
+                <label class="field">
+                  <span class="field__label">Имя</span>
+                  <input class="field__input" type="text" name="name" placeholder="Имя" autocomplete="name" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Почта</span>
+                  <input class="field__input" type="email" name="email" placeholder="example@gmail.com" autocomplete="email" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Телефон</span>
+                  <input class="field__input" type="tel" name="phone" placeholder="+7 0000000000" autocomplete="tel" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Зона</span>
+                  <select class="field__input field__select" name="zone" required>
+                    <option value="" selected disabled>Выберите зону</option>
+                    <option value="standard">Стандарт</option>
+                    <option value="standard_plus">Стандарт+</option>
+                    <option value="bootcamp">Бут кемп</option>
+                    <option value="ps5">PS5</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Тариф</span>
+                  <select class="field__input field__select" name="tariff" required>
+                    <option value="" selected disabled>Выберите тариф</option>
+                    <!-- позже подгрузишь из БД -->
+                    <option value="1h">1 час</option>
+                    <option value="3h">3 часа</option>
+                    <option value="night">Ночь</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Дата</span>
+                  <input class="field__input field__date" type="date" name="date" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Время</span>
+                  <input class="field__input" type="time" name="time" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Гости</span>
+
+                  <div class="counter" data-counter>
+                    <button class="counter__btn" type="button" data-dec aria-label="Уменьшить">−</button>
+                    <input class="counter__input" type="number" name="guests" min="1" max="20" value="1" inputmode="numeric" />
+                    <button class="counter__btn" type="button" data-inc aria-label="Увеличить">+</button>
+                  </div>
+                </label>
+              </div>
+
+
+              <label class="field field--full">
+                <span class="field__label">Доп. информация</span>
+                <textarea class="field__input field__textarea" name="comment" placeholder="Введите текст..."></textarea>
+              </label>
+
+              <div class="loc-form__actions">
+                <button class="corner-btn corner-btn--sm" type="submit"><span></span>Отправить</button>
+              </div>
+            </form>
+          </div>
+        </div>
+<footer class="footer" aria-label="Подвал сайта">
+      <div class="page footer__inner">
+        <div class="footer__left">
+          <img class="footer__logo" src="img/logo.svg" alt="Delta Game" />
+          <p class="footer__copy">©All rights reserved Delta Game 2026</p>
+        </div>
+
+        <nav class="footer__links" aria-label="Документы">
+          <a class="footer__link" href="#">Политика обработки персональных данных</a>
+          <a class="footer__link" href="#">Согласие на обработку персональных данных</a>
+          <a class="footer__link" href="#">Пользовательское соглашение</a>
+        </nav>
+
+        <div class="footer__social" aria-label="Социальные сети">
+          <a class="footer__icon" href="#" aria-label="VK">
+            <img src="img/Vk.svg" alt="" />
+          </a>
+          <a class="footer__icon" href="#" aria-label="Telegram">
+            <img src="img/Telegram.svg" alt="" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+
+      </div>
+    </section>
+
+
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
